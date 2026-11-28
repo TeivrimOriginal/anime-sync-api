@@ -118,3 +118,12 @@ API стирала бы всю статистику прогонов.
 ## Автор
 
 Данила Аринов — <teivrim@gmail.com>, <https://github.com/TeivrimOriginal>
+
+## Deploy to Vercel
+
+Vercel detects the FastAPI app automatically at `app/main.py` (the `app` object) and installs `requirements.txt`. Python 3.12 is pinned in `.python-version`.
+
+1. Import `TeivrimOriginal/anime-sync-api` into a Vercel project (Framework: FastAPI / auto-detect).
+2. Keep Root Directory as `.`; leave Build Command and Output Directory at their defaults.
+3. Add `DATABASE_URL` in Vercel for a real database (`postgresql+asyncpg://...`). Without it the app falls back to an ephemeral SQLite database at `/tmp/anime.db` (fine for a demo, not persistent).
+4. `.vercelignore` excludes tests and local-only files from the function bundle.

@@ -1,0 +1,10 @@
+.github/
+tests/
+pytest.ini
+requirements-dev.txt
+docker-compose.yml
+docker-compose.host.yml
+__pycache__/
+*.pyc
+*.db
+.env
